@@ -1,0 +1,34 @@
+# Python & Virtual Environment
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.spec
+build/
+dist/
+logs/
+updates/
+
+# Private Owner / Secrets / Local Licensing Archives (NEVER PUSH)
+admin_secrets/
+cloudflare-worker/
+PRIBADI_PEMILIK/
+Siskeudes_AutoBot_Pro_UPLOAD/
+admin_keygen_gui.py
+admin_signer.py
+license_core.py
+app_pro_pribadi.py
+assets/keygen_icon.ico
+BACA_PANDUAN.txt
+
+# Personal Village Data, Snapshots, & Large Release Binaries
+Template_Bukti_Pengeluaran_Siskeudes.xlsx
+ui_snapshot.json
+siskeudes_form.png
+*.exe
+*.zip
+*.mp4
+*.pem
+*.log
+*.old
+*.part

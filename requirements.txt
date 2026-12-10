@@ -1,0 +1,8 @@
+pywinauto>=0.6.8
+openpyxl>=3.1.2
+pyperclip>=1.9.0
+pyautogui>=0.9.54
+pillow>=10.0.0
+customtkinter>=5.2.2
+cryptography>=42.0.0
+pyinstaller>=6.0.0

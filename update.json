@@ -1,0 +1,8 @@
+{
+  "version": "2.1.0",
+  "versionName": "2.1.0",
+  "assetName": "Siskeudes_AutoBot_Pro.exe",
+  "downloadUrl": "https://github.com/deathhc/siskeudes-autobot-pro/releases/latest/download/Siskeudes_AutoBot_Pro.exe",
+  "releaseUrl": "https://github.com/deathhc/siskeudes-autobot-pro/releases/tag/v2.1.0",
+  "changelog": "Rilis perdana di GitHub!\n- Fitur baru: Auto-Update otomatis via GitHub Releases (cek versi di latar belakang, unduh & pasang .exe otomatis + restart).\n- Auto-Input Bukti Pengeluaran (Kwitansi) dari Excel ke Siskeudes 2026 v2.0.9 dengan verifikasi nama & resume anti-dobel.\n- Auto-Cetak Kuitansi beruntun ke printer, mendukung SPP Biasa maupun SPP Daftar Nominatif (SILTAP).\n- 100% Gratis & Lokal tanpa kunci aktivasi."
+}
